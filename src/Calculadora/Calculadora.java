@@ -33,6 +33,19 @@ public class Calculadora {
     public double getNumero2(){
         return numero2;
     }
+    
+    //métodos de la clase
+
+    public double suma() {
+        double suma=numero1+numero2;
+        return suma;
+    }
+
+    public double resta() {
+        double resta=numero1-numero2;
+        return resta;
+    }
+    
     public double multiplicacion(){
         double multiplicacion=numero1*numero2;
         return multiplicacion;
