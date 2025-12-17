@@ -1,0 +1,21 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package Calculadora;
+
+/**
+ *
+ * @author Adrian Valle Hidalgo
+ */
+public class Calculadora {
+    // Atributos de la clase
+    private double numero1, numero2;
+
+    // Constructores
+
+    public calculadora(double numero1, double numero2){
+        this.numero1=numero1;
+        this.numero2=numero2;
+    }
+}
